@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A little corner of the internet for Dikairos' projects, learning, and other things."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Dikairos — a little bit of everything</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="theme.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Dikairos, back to top">
+        <span>dikarious<span class="brand-period">.</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#learning">Learning</a>
+        <a href="#about">A little more</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-note" href="#about"><span aria-hidden="true">✳</span> come say hi</a>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Dark theme"
+          aria-pressed="false"
+          title="Toggle dark theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          
+          <h1 id="hero-title">Hi, I’m Dikarious<span class="wave" aria-hidden="true">✳</span><br />I make things<span class="highlight"> happen.</span></h1>
+          <p class="hero-description">
+            Welcome to my corner of the internet — a little collection of things I’ve built,
+            things I’ve learned, and whatever I’m curious about next.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#about">A little about me <span aria-hidden="true">↗</span></a>
+          </div>
+          <span class="hand-note">made with curiosity <span aria-hidden="true">♡</span></span>
+        </div>
+
+        <div class="hero-art" role="img" aria-label="Abstract black-and-white illustration with ocean-blue accents">
+          <div class="art-card">
+            <div class="art-sun"></div>
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-spark spark-one">✳</div>
+            <div class="art-spark spark-two">✦</div>
+            <div class="art-blob"></div>
+            <div class="art-caption"><span>currently</span><strong>making cool stuff</strong></div>
+          </div>
+          <span class="art-sticker sticker-top">hello there!</span>
+          <span class="art-sticker sticker-bottom">✿ nice to meet you</span>
+        </div>
+        <a class="scroll-hint" href="#projects"><span></span> scroll a little</a>
+      </section>
+
+      <section class="projects section-wrap" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A few things I’ve been up to</p>
+            <h2 id="projects-title">The good stuff<span class="highlight">.</span></h2>
+          </div>
+          <span class="section-doodle" aria-hidden="true">↘</span>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-art project-art-peach" aria-hidden="true">
+              <span class="project-number">01</span>
+              <span class="project-illustration illustration-flower">✿</span>
+              <span class="project-art-label">a little idea<br />turned real</span>
+            </div>
+            <div class="project-info">
+              <div><p class="project-type">FEATURED PROJECT</p><h3>Your next favorite project</h3></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+              <p class="project-description">Add a project you’re proud of here. What does it do, and what made you want to make it?</p>
+              <div class="tag-list"><span>Web design</span><span>Just for fun</span></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art-lilac" aria-hidden="true">
+              <span class="project-number">02</span>
+              <span class="project-illustration illustration-star">✳</span>
+              <span class="art-orbit mini-orbit"></span>
+              <span class="project-art-label">tiny but<br />mighty</span>
+            </div>
+            <div class="project-info">
+              <div><p class="project-type">A SIDE QUEST</p><h3>Something else you made</h3></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+              <p class="project-description">A mini description goes here. Share the interesting bit, not just the technical bit.</p>
+              <div class="tag-list"><span>Experiment</span><span>In progress</span></div>
+            </div>
+          </article>
+        </div>
+        <a class="github-link" href="https://github.com/Dikairos" target="_blank" rel="noreferrer">
+          <span>More little experiments on GitHub</span><span aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <section class="learning section-wrap" id="learning" aria-labelledby="learning-title">
+        <div class="learning-card">
+          <div class="learning-copy">
+            <p class="eyebrow">Always a work in progress</p>
+            <h2 id="learning-title">Curiosity is<br />kind of my <span class="highlight">thing.</span></h2>
+            <p>New skills, happy accidents, and those “wait, I can actually do that?” moments. This is where the learning journey goes.</p>
+            <a class="text-link" href="#about">What I’m exploring <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="learning-sticker" aria-label="Stay curious">
+            <span class="sticker-star" aria-hidden="true">✳</span>
+            <span>stay<br />curious</span>
+            <span class="sticker-smile" aria-hidden="true">☺</span>
+          </div>
+          <span class="learning-scribble" aria-hidden="true">✧</span>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about" aria-labelledby="about-title">
+        <div class="about-intro">
+          <p class="eyebrow">The human behind the pixels</p>
+          <h2 id="about-title">A little more<br />about <span class="highlight">me.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="about-copy">I’m Dikairos — a curious human who likes making things, learning how they work, and finding creative ways to solve little problems. This site is a work in progress, just like me.</p>
+          <div class="about-notes">
+            <div><span class="note-icon note-yellow">✦</span><p><strong>Things I’m into</strong><br />Add your hobbies, interests, or current obsessions here.</p></div>
+            <div><span class="note-icon note-pink">♡</span><p><strong>Things I’m learning</strong><br />Add a skill, a course, or something you’re exploring.</p></div>
+          </div>
+          <a class="button button-dark" href="mailto:hello@example.com">Say hello <span aria-hidden="true">↗</span></a>
+          <p class="email-note">Swap in your email address to make this button yours.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home"><span>dikarious<span class="brand-period">.</span></span></a>
+      <p>Made with purpose <span aria-hidden="true">♡</span> © 2026</p>
+      <a class="back-top" href="#home">back to top ↑</a>
+    </footer>
+  </body>
+</html>
