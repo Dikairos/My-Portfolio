@@ -20,7 +20,7 @@ function updateThemeToggle() {
     : systemTheme.matches;
 
   themeToggle.setAttribute("aria-pressed", String(isDark));
-  themeColor.setAttribute("content", isDark ? "#111111" : "#ffffff");
+  themeColor.setAttribute("content", isDark ? "#111111" : "#faf8f2");
 }
 
 themeToggle.addEventListener("click", () => {
